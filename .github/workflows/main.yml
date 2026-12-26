@@ -21,7 +21,7 @@ jobs:
     steps:
       # Step 1: Check out the repository
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # Step 2: Set up JDK 17 (also caches Gradle dependencies/wrapper)
       - name: Set up JDK 25
@@ -33,7 +33,7 @@ jobs:
 
       # Step 3: Set up Android SDK
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
           packages: 'platform-tools'  # the old 'tools' package no longer exists
 
